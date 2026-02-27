@@ -1,0 +1,25 @@
+{:paths ["src/"]
+ :deps {org.clojure/clojure {:mvn/version "1.12.4"}
+        camel-snake-kebab/camel-snake-kebab {:mvn/version "0.4.2"}
+        cheshire/cheshire {:mvn/version "5.10.0"}
+        clj-rss/clj-rss {:mvn/version "0.2.6"}
+        clj-text-decoration/clj-text-decoration {:mvn/version "0.0.3"}
+        
+        com.novemberain/pantomime {:mvn/version "2.11.0"
+                                   :exclusions [selmer/selmer]}
+        
+        enlive/enlive {:mvn/version "1.1.6"}
+        hawk/hawk {:mvn/version "0.2.11"}
+        hiccup/hiccup {:mvn/version "1.0.5"}
+        org.clj-commons/pretty {:mvn/version "2.6.0"}
+        me.raynes/fs {:mvn/version "1.4.6"}
+        net.mikera/imagez {:mvn/version "0.12.0"}
+        org.clojars.simon_brooke/real-name {:mvn/version "1.0.1"}
+        pandect/pandect {:mvn/version "0.6.1"}
+        prismatic/schema {:mvn/version "1.1.12"}
+        selmer/selmer {:mvn/version "1.12.61"}}
+ :aliases {:test {:extra-paths ["test/"]
+                  :extra-deps {io.github.cognitect-labs/test-runner
+                               {:git/tag "v0.5.1" :git/sha "dfb30dd"}}
+                  :main-opts ["-m" "cognitect.test-runner"]
+                  :exec-fn cognitect.test-runner.api/test}}}

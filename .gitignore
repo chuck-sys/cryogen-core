@@ -16,6 +16,7 @@ pom.xml.asc
 /.clj-kondo/
 /.lsp/
 /.calva/
+/.cpcache/
 src/cryogen_core/scratch.clj
 
 *.code-workspace
